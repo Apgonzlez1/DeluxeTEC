@@ -9,9 +9,9 @@ if (!app) {
 app.innerHTML = `
   <header class="site-header">
     <div class="container header-content">
-      <a class="brand" href="#inicio" aria-label="Tecno Import, ir al inicio">
+      <a class="brand" href="#inicio" aria-label="Deluxe Importadora TechnologyImport, ir al inicio">
         <img src="/LOGO%20TECNO%20IMPORT.png" alt="" />
-        <span><strong>TECNO IMPORT</strong><small>TECNOLOGÍA · SEGURIDAD</small></span>
+        <span><strong>TECHNOLOGY IMPORT</strong><small>SOLUCIONES TECNOLÓGICAS</small></span>
       </a>
       <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Abrir menú">
         <span></span><span></span><span></span>
@@ -21,7 +21,7 @@ app.innerHTML = `
         <a href="#nosotros"><span>02</span> Nosotros</a>
         <a href="#productos"><span>03</span> Productos</a>
         <a href="#servicios"><span>04</span> Servicios</a>
-        <a class="nav-contact" href="#contacto">Hablemos <span aria-hidden="true">↗</span></a>
+        <a class="nav-contact" href="#contacto">Solicitar cotización <span aria-hidden="true">↗</span></a>
       </nav>
     </div>
   </header>
@@ -31,14 +31,14 @@ app.innerHTML = `
       <div class="hero-grid"></div>
       <div class="container hero-content">
         <div class="hero-copy">
-          <p class="eyebrow"><span class="eyebrow-line"></span> TECNOLOGÍA · SEGURIDAD · CONFIANZA</p>
-          <h1>La tecnología que impulsa <span>tu futuro.</span></h1>
-          <p class="hero-description">Soluciones tecnológicas y de seguridad pensadas para conectar, proteger y hacer crecer tu negocio.</p>
+          <p class="eyebrow"><span class="eyebrow-line"></span> TECNOLOGÍA EDUCATIVA · SEGURIDAD · SUMINISTRO</p>
+          <h1>Tecnología para educar, proteger y <span>crecer.</span></h1>
+          <p class="hero-description">Comercializamos, importamos y distribuimos soluciones tecnológicas para organizaciones educativas, institucionales y empresariales.</p>
           <div class="hero-actions">
-            <a class="button button-primary" href="#productos">Explorar soluciones <span aria-hidden="true">↗</span></a>
-            <a class="text-link" href="#nosotros">Conoce quiénes somos <span aria-hidden="true">↓</span></a>
+            <a class="button button-primary" href="#contacto">Solicitar cotización <span aria-hidden="true">↗</span></a>
+            <a class="text-link" href="#productos">Conoce nuestras soluciones <span aria-hidden="true">↓</span></a>
           </div>
-          <div class="hero-note"><span class="status-dot"></span> Tecnología para empresas y personas</div>
+          <div class="hero-note"><span class="status-dot"></span> Un aliado para organizaciones públicas y privadas</div>
         </div>
         <div class="hero-visual" aria-label="Ilustración abstracta de tecnología y seguridad" role="img">
           <div class="visual-orbit orbit-one"></div>
@@ -60,10 +60,10 @@ app.innerHTML = `
 
     <section class="intro-strip" aria-label="Resumen de soluciones">
       <div class="container intro-strip-content">
-        <p>Un aliado tecnológico<br /><strong>de principio a fin.</strong></p>
-        <div class="strip-item"><span>01</span><div><strong>Asesoría cercana</strong><small>Encontramos lo que necesitas</small></div></div>
-        <div class="strip-item"><span>02</span><div><strong>Soluciones integrales</strong><small>Todo en un mismo lugar</small></div></div>
-        <div class="strip-item"><span>03</span><div><strong>Soporte confiable</strong><small>Te acompañamos en el proceso</small></div></div>
+        <p>Un aliado estratégico<br /><strong>para cada organización.</strong></p>
+        <div class="strip-item"><span>01</span><div><strong>Tecnología educativa</strong><small>Integridad académica e investigación</small></div></div>
+        <div class="strip-item"><span>02</span><div><strong>Seguridad institucional</strong><small>Protección, identificación y control</small></div></div>
+        <div class="strip-item"><span>03</span><div><strong>Importación y suministro</strong><small>Equipos y componentes tecnológicos</small></div></div>
       </div>
     </section>
 
@@ -71,23 +71,23 @@ app.innerHTML = `
       <div class="container about-layout">
         <div class="section-heading">
           <p class="eyebrow eyebrow-dark"><span class="eyebrow-line"></span> 02 / NOSOTROS</p>
-          <h2>La confianza también se <span>construye.</span></h2>
+          <h2>Tecnología que abre <span>posibilidades.</span></h2>
         </div>
         <div class="about-copy">
-          <p class="lead">En Tecno Import acercamos la tecnología a las personas y empresas que quieren avanzar con seguridad.</p>
-          <p>Somos un equipo enfocado en ofrecer productos y soluciones tecnológicas con asesoría clara, atención cercana y compromiso en cada proyecto.</p>
-          <a class="text-link text-link-dark" href="#contacto">Conversemos sobre tu proyecto <span aria-hidden="true">↗</span></a>
+          <p class="lead">DELUXE IMPORTADORA TECHNOLOGYIMPORT S.A.S. comercializa, importa y distribuye soluciones tecnológicas para el sector educativo, institucional y empresarial.</p>
+          <p>Conectamos las necesidades de cada organización con herramientas educativas, sistemas de seguridad y abastecimiento tecnológico especializado.</p>
+          <a class="text-link text-link-dark" href="#contacto">Conversemos sobre tu organización <span aria-hidden="true">↗</span></a>
         </div>
         <div class="values-grid">
           <article class="value-card">
             <span class="value-number">A</span>
             <h3>Nuestra misión</h3>
-            <p>Facilitar el acceso a tecnología y seguridad confiables, con soluciones adecuadas para cada necesidad.</p>
+            <p>Proveer soluciones tecnológicas confiables que fortalezcan la educación, la seguridad y la gestión de las organizaciones.</p>
           </article>
           <article class="value-card value-card-accent">
             <span class="value-number">B</span>
             <h3>Nuestra visión</h3>
-            <p>Ser un aliado reconocido por conectar innovación, servicio y confianza en cada solución.</p>
+            <p>Consolidarnos como aliado estratégico en soluciones tecnológicas, educativas, de seguridad y abastecimiento.</p>
           </article>
         </div>
       </div>
@@ -98,28 +98,28 @@ app.innerHTML = `
         <div class="section-topline">
           <div class="section-heading">
             <p class="eyebrow"><span class="eyebrow-line"></span> 03 / PRODUCTOS</p>
-            <h2>La herramienta ideal<br />para <span>cada desafío.</span></h2>
+            <h2>Tres líneas de negocio.<br /><span>Un aliado estratégico.</span></h2>
           </div>
-          <p class="section-intro">Explora nuestras categorías y encuentra tecnología confiable para tu hogar, empresa o próximo proyecto.</p>
+          <p class="section-intro">Soluciones y suministros tecnológicos para universidades, centros educativos, instituciones y empresas.</p>
         </div>
         <div class="product-grid">
           <a class="product-card" href="#contacto">
-            <span class="card-index">01 — EQUIPOS</span>
+            <span class="card-index">01 — TECNOLOGÍA EDUCATIVA</span>
             <div class="product-art art-computer"><div class="screen"><div></div><i></i></div><div class="screen-stand"></div></div>
-            <h3>Computación</h3><p>Equipos y accesorios para trabajar, estudiar y crear.</p><span class="card-arrow" aria-hidden="true">↗</span>
+            <h3>Integridad académica</h3><p>Sistemas antiplagio y herramientas para fortalecer la investigación y los procesos educativos.</p><span class="card-arrow" aria-hidden="true">↗</span>
           </a>
           <a class="product-card" href="#contacto">
-            <span class="card-index">02 — PROTECCIÓN</span>
+            <span class="card-index">02 — SEGURIDAD INSTITUCIONAL</span>
             <div class="product-art art-camera"><div class="camera-body"><i></i><b></b></div><div class="camera-mount"></div></div>
-            <h3>Seguridad</h3><p>Videovigilancia y control para cuidar lo que importa.</p><span class="card-arrow" aria-hidden="true">↗</span>
+            <h3>Seguridad y gestión</h3><p>Equipos para protección, identificación y control en bibliotecas, centros educativos y empresas.</p><span class="card-arrow" aria-hidden="true">↗</span>
           </a>
           <a class="product-card" href="#contacto">
-            <span class="card-index">03 — CONEXIÓN</span>
-            <div class="product-art art-network"><div class="network-core">Wi-Fi</div><i class="node node-a"></i><i class="node node-b"></i><i class="node node-c"></i><i class="node node-d"></i><span class="network-line line-a"></span><span class="network-line line-b"></span><span class="network-line line-c"></span></div>
-            <h3>Redes y conectividad</h3><p>Infraestructura para mantener todo conectado.</p><span class="card-arrow" aria-hidden="true">↗</span>
+            <span class="card-index">03 — IMPORTACIÓN Y SUMINISTRO</span>
+            <div class="product-art art-supply"><div class="supply-box supply-box-back"></div><div class="supply-box supply-box-front"><span>TECH</span></div><div class="supply-orbit"></div></div>
+            <h3>Abastecimiento tecnológico</h3><p>Equipos, dispositivos, componentes eléctricos, repuestos y accesorios especializados.</p><span class="card-arrow" aria-hidden="true">↗</span>
           </a>
         </div>
-        <div class="products-footer"><span>¿Buscas una marca o producto específico?</span><a class="text-link" href="#contacto">Pregúntanos <span aria-hidden="true">↗</span></a></div>
+        <div class="products-footer"><span>¿Tu organización necesita una solución o suministro específico?</span><a class="text-link" href="#contacto">Solicita una cotización <span aria-hidden="true">↗</span></a></div>
       </div>
     </section>
 
@@ -128,15 +128,15 @@ app.innerHTML = `
         <div class="section-topline services-heading">
           <div class="section-heading">
             <p class="eyebrow eyebrow-dark"><span class="eyebrow-line"></span> 04 / SERVICIOS</p>
-            <h2>Más que tecnología.<br /><span>Un equipo a tu lado.</span></h2>
+            <h2>Soluciones para necesidades<br /><span>reales de cada sector.</span></h2>
           </div>
-          <p class="section-intro">Te ayudamos a llevar tus ideas a soluciones reales, desde la primera conversación hasta la puesta en marcha.</p>
+          <p class="section-intro">Acompañamos a organizaciones públicas y privadas en la selección de herramientas, sistemas y suministros tecnológicos.</p>
         </div>
         <div class="service-list">
-          <article class="service-row"><span class="service-number">01</span><div class="service-symbol">⌘</div><div><h3>Soluciones tecnológicas</h3><p>Asesoría para elegir e integrar equipos y tecnología de acuerdo con tus objetivos.</p></div><a href="#contacto" aria-label="Consultar sobre soluciones tecnológicas">↗</a></article>
-          <article class="service-row"><span class="service-number">02</span><div class="service-symbol">⌖</div><div><h3>Seguridad electrónica</h3><p>Alternativas de videovigilancia y control para proteger espacios y activos.</p></div><a href="#contacto" aria-label="Consultar sobre seguridad electrónica">↗</a></article>
-          <article class="service-row"><span class="service-number">03</span><div class="service-symbol">⌁</div><div><h3>Redes y conectividad</h3><p>Orientación para conectar tus dispositivos y fortalecer tu infraestructura.</p></div><a href="#contacto" aria-label="Consultar sobre redes y conectividad">↗</a></article>
-          <article class="service-row"><span class="service-number">04</span><div class="service-symbol">◇</div><div><h3>Proyectos a la medida</h3><p>Un acompañamiento cercano para planear la solución que tu proyecto necesita.</p></div><a href="#contacto" aria-label="Consultar sobre proyectos a la medida">↗</a></article>
+          <article class="service-row"><span class="service-number">01</span><div class="service-symbol">⌘</div><div><h3>Tecnología para educación e investigación</h3><p>Sistemas antiplagio y herramientas tecnológicas para universidades, institutos y centros de formación.</p></div><a href="#contacto" aria-label="Consultar sobre tecnología educativa">↗</a></article>
+          <article class="service-row"><span class="service-number">02</span><div class="service-symbol">⌖</div><div><h3>Seguridad electrónica</h3><p>Equipos y sistemas para la protección, identificación y control de espacios, recursos e instalaciones.</p></div><a href="#contacto" aria-label="Consultar sobre seguridad electrónica">↗</a></article>
+          <article class="service-row"><span class="service-number">03</span><div class="service-symbol">⌁</div><div><h3>Soluciones institucionales</h3><p>Alternativas tecnológicas para bibliotecas, centros educativos, instituciones y empresas.</p></div><a href="#contacto" aria-label="Consultar sobre soluciones institucionales">↗</a></article>
+          <article class="service-row"><span class="service-number">04</span><div class="service-symbol">◇</div><div><h3>Importación y suministro tecnológico</h3><p>Equipos, dispositivos, componentes, partes eléctricas, repuestos y accesorios especializados.</p></div><a href="#contacto" aria-label="Consultar sobre importación y suministro tecnológico">↗</a></article>
         </div>
       </div>
     </section>
@@ -145,22 +145,32 @@ app.innerHTML = `
       <div class="container contact-layout">
         <div class="contact-copy">
           <p class="eyebrow"><span class="eyebrow-line"></span> 05 / CONTACTO</p>
-          <h2>Tu próximo proyecto<br />empieza con <span>un hola.</span></h2>
-          <p>Cuéntanos qué necesitas. Estamos listos para ayudarte a encontrar la solución adecuada.</p>
+          <h2>Abastece tu proyecto<br />con el aliado <span>adecuado.</span></h2>
+          <p>Cuéntanos qué necesita tu organización y solicita una cotización para productos, soluciones educativas o seguridad institucional.</p>
           <div class="contact-options">
             <a href="https://w.app/b9p0cl" target="_blank" rel="noreferrer"><span class="contact-option-icon">↗</span><span><small>WHATSAPP</small><strong>Iniciar una conversación</strong></span><span class="option-arrow">↗</span></a>
             <a href="mailto:deluxeimport26@gmail.com"><span class="contact-option-icon">@</span><span><small>CORREO EMPRESARIAL</small><strong>deluxeimport26@gmail.com</strong></span><span class="option-arrow">↗</span></a>
           </div>
         </div>
         <form class="contact-form" id="contact-form">
-          <div class="form-heading"><span>HABLEMOS</span><span class="form-step">01 — 03</span></div>
-          <label for="name">¿Cómo te llamas?</label>
+          <div class="form-heading"><span>SOLICITA UNA COTIZACIÓN</span><span class="form-step">01 — 04</span></div>
+          <label for="name">Nombre de contacto</label>
           <input id="name" name="name" type="text" autocomplete="name" placeholder="Tu nombre" required />
+          <label for="organization">Institución u organización</label>
+          <input id="organization" name="organization" type="text" autocomplete="organization" placeholder="Nombre de tu organización" />
           <label for="email">¿A qué correo te respondemos?</label>
           <input id="email" name="email" type="email" autocomplete="email" placeholder="nombre@empresa.com" required />
-          <label for="message">Cuéntanos un poco más</label>
-          <textarea id="message" name="message" rows="3" placeholder="Estoy buscando..." required></textarea>
-          <button class="button button-primary form-submit" type="submit">Preparar mensaje <span aria-hidden="true">↗</span></button>
+          <label for="business-line">Línea de interés</label>
+          <select id="business-line" name="business-line" required>
+            <option value="" disabled selected>Selecciona una solución</option>
+            <option>Tecnología educativa y sistemas antiplagio</option>
+            <option>Seguridad electrónica y soluciones institucionales</option>
+            <option>Importación y suministro tecnológico</option>
+            <option>Otra consulta</option>
+          </select>
+          <label for="message">¿Qué necesita tu organización?</label>
+          <textarea id="message" name="message" rows="3" placeholder="Cuéntanos qué productos o soluciones buscas..." required></textarea>
+          <button class="button button-primary form-submit" type="submit">Enviar solicitud <span aria-hidden="true">↗</span></button>
           <p class="form-note" id="form-note">Se abrirá tu correo para que puedas revisar y enviar tu mensaje.</p>
         </form>
       </div>
@@ -169,15 +179,15 @@ app.innerHTML = `
 
   <footer class="site-footer">
     <div class="container footer-content">
-      <a class="footer-brand" href="#inicio" aria-label="Tecno Import, volver al inicio"><img src="/LOGO%20TECNO%20SAS.png" alt="Tecno Import S.A.S." /></a>
-      <div class="footer-company"><strong>Tecnología · Seguridad · Confianza</strong><span>Santo Domingo, Ecuador</span><a href="mailto:deluxeimport26@gmail.com">deluxeimport26@gmail.com</a></div>
+      <a class="footer-brand" href="#inicio" aria-label="Deluxe Importadora TechnologyImport, volver al inicio"><img src="/LOGO%20TECNO%20SAS.png" alt="Logo de TechnologyImport S.A.S." /></a>
+      <div class="footer-company"><strong>DELUXE IMPORTADORA TECHNOLOGYIMPORT S.A.S.</strong><span>Santo Domingo, Ecuador</span><a href="mailto:deluxeimport26@gmail.com">deluxeimport26@gmail.com</a></div>
       <div class="footer-socials" aria-label="Redes sociales">
         <span aria-label="Facebook"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M13.5 21v-8.2h2.8l.4-3.2h-3.2v-2c0-.9.3-1.6 1.6-1.6H17V3.1c-.4-.1-1.4-.1-2.6-.1-2.6 0-4.4 1.6-4.4 4.5v2.1H7v3.2h3V21h3.5Z"/></svg></span>
         <span aria-label="Instagram"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.2" y="3.2" width="17.6" height="17.6" rx="5"/><circle cx="12" cy="12" r="4.1"/><circle class="social-dot" cx="17.6" cy="6.8" r="1"/></svg></span>
         <span aria-label="TikTok"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15.7 3h-3.4v11.2a2.4 2.4 0 1 1-2.1-2.4V8.4a6 6 0 1 0 5.5 6V8.7a8.3 8.3 0 0 0 4.6 1.4V6.7a4.9 4.9 0 0 1-4.6-3.7Z"/></svg></span>
       </div>
       <a href="#inicio" class="back-top">Volver arriba ↑</a>
-      <small>© ${new Date().getFullYear()} Tecno Import S.A.S. Todos los derechos reservados.</small>
+      <small>© ${new Date().getFullYear()} Deluxe Importadora TechnologyImport S.A.S. Todos los derechos reservados.</small>
     </div>
   </footer>
   <a class="whatsapp-float" href="https://w.app/b9p0cl" target="_blank" rel="noreferrer" aria-label="Escríbenos por WhatsApp">
@@ -207,9 +217,9 @@ document.querySelector<HTMLFormElement>('#contact-form')?.addEventListener('subm
   event.preventDefault()
   const form = event.currentTarget as HTMLFormElement
   const formData = new FormData(form)
-  const subject = encodeURIComponent(`Consulta de ${formData.get('name')}`)
+  const subject = encodeURIComponent(`Solicitud de cotización - ${formData.get('name')}`)
   const body = encodeURIComponent(
-    `Nombre: ${formData.get('name')}\nCorreo: ${formData.get('email')}\n\nMensaje:\n${formData.get('message')}`,
+    `Nombre: ${formData.get('name')}\nOrganización: ${formData.get('organization') || 'No especificada'}\nCorreo: ${formData.get('email')}\nLínea de interés: ${formData.get('business-line')}\n\nNecesidad:\n${formData.get('message')}`,
   )
 
   window.location.href = `mailto:deluxeimport26@gmail.com?subject=${subject}&body=${body}`
